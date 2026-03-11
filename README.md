@@ -225,7 +225,7 @@ ros2 launch jetson_pkg nav2.launch.py
 
 ## Team
 
-**Mohammed Ayan Syed** — IAST Software Solutions
+**Mohammed Ayan Syed and TEAM** — IAST Software Solutions
 
 ---
 
