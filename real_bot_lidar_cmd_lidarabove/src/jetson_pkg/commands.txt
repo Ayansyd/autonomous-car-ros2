@@ -1,0 +1,44 @@
+--------- YD Lidar X2 ----------
+ 
+#port permit
+sudo chmod 666 /dev/ttyUSB0
+ 
+# to run ydlidar sdk test example-
+cd Desktop/real_bot_lidar_cmd/src/YDLidar-SDK/
+rm -rf build/
+cmake -Bbuild 
+cd build
+make 
+sudo make install
+./tri_test
+#then give port(ttyUSB0) as 1 and baudrate(115200) as 0 as required
+
+ 
+##### running the launch files #####
+#for lidar launch
+cd Downloads/real_robot_lidar_cmd/src/ydlidar_ros2_driver 
+rm -rf build/ install/ log/
+colcon build --symlink-install
+source install/setup.bash
+
+
+
+
+---------------------- To run slam, navigation -----------------------
+
+For creating new Map with slam,
+   source install/setup.bash
+1. ros2 launch jetson_pkg slam_mapping.launch.py 
+2. ros2 run teleop_twist_keyboard teleop_twist_keyboard
+ 
+To save map,
+1. ros2 run nav2_map_server map_saver_cli -f <MY_MAP_NAME> (Run this after u finish making map but before closing the terminal)
+
+To run navigation,
+1. ros2 launch jetson_pkg nav2.launch.py
+2. #ros2 run nav2_util lifecycle_bringup map_server
+3. #ros2 run nav2_util lifecycle_bringup amcl
+
+
+ 
+ 

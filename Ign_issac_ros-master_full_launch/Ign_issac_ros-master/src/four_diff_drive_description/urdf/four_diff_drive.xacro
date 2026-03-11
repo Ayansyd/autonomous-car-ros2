@@ -1,0 +1,194 @@
+<?xml version="1.0" ?>
+<robot name="four_diff_drive" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find four_diff_drive_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find four_diff_drive_description)/urdf/four_diff_drive.trans" />
+<xacro:include filename="$(find four_diff_drive_description)/urdf/four_diff_drive.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-1.5710664418008797 0.008211450466210767 2.8272739344807496" rpy="0 0 0"/>
+    <mass value="107005.2618481061"/>
+    <inertia ixx="270844.394777" iyy="1316474.204792" izz="1421590.4356" ixy="4352.849251" iyz="-995.834454" ixz="73115.613826"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="DepthCam_1">
+  <inertial>
+    <origin xyz="0.00989657848931702 -1.6478061597707675e-05 0.5449599527542226" rpy="0 0 0"/>
+    <mass value="362.0968460492195"/>
+    <inertia ixx="31.424354" iyy="13.052276" izz="21.651591" ixy="-0.001282" iyz="-0.000127" ixz="-0.213073"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.95623 6.3e-05 -3.723376" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/DepthCam_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.95623 6.3e-05 -3.723376" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/DepthCam_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="Lidar_1">
+  <inertial>
+    <origin xyz="-4.082641567038081e-07 3.894528988371255e-07 0.03749953615637791" rpy="0 0 0"/>
+    <mass value="18.496126748009836"/>
+    <inertia ixx="0.05491" iyy="0.05491" izz="0.092481" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-3.030521 6.3e-05 -3.723376" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/Lidar_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-3.030521 6.3e-05 -3.723376" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/Lidar_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="forward_left_wheel_1">
+  <inertial>
+    <origin xyz="-1.7086498851348608e-06 -0.006626777692089636 -7.064411056800779e-06" rpy="0 0 0"/>
+    <mass value="13638.923224977972"/>
+    <inertia ixx="6203.476151" iyy="11748.620835" izz="6203.498885" ixy="0.728458" iyz="-0.001351" ixz="-0.000378"/>
+  </inertial>
+  <visual>
+    <origin xyz="-3.281761 2.112563 -1.204635" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/forward_left_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-3.281761 2.112563 -1.204635" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/forward_left_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="back_left_wheel_1">
+  <inertial>
+    <origin xyz="-1.4354485489143087e-06 -0.3862143182526938 3.985196360467569e-06" rpy="0 0 0"/>
+    <mass value="14508.449716896648"/>
+    <inertia ixx="6263.951037" iyy="11783.437938" izz="6263.912216" ixy="-0.000128" iyz="-0.000569" ixz="0.001301"/>
+  </inertial>
+  <visual>
+    <origin xyz="3.38075 1.722563 -1.204625" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/back_left_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="3.38075 1.722563 -1.204625" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/back_left_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="back_right_wheel_1">
+  <inertial>
+    <origin xyz="-1.4159877443908897e-06 0.3862197716848885 3.905930214154196e-06" rpy="0 0 0"/>
+    <mass value="14508.486305969262"/>
+    <inertia ixx="6263.960746" iyy="11783.452308" izz="6263.922738" ixy="-6.8e-05" iyz="0.001861" ixz="0.002301"/>
+  </inertial>
+  <visual>
+    <origin xyz="3.38075 -1.722438 -1.204625" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/back_right_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="3.38075 -1.722438 -1.204625" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/back_right_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="forward_right_wheel_1">
+  <inertial>
+    <origin xyz="-2.148909671095822e-06 0.00664711070074997 -4.992601070785696e-06" rpy="0 0 0"/>
+    <mass value="13638.945423982233"/>
+    <inertia ixx="6203.517095" iyy="11748.642252" izz="6203.481604" ixy="-0.000225" iyz="0.713986" ixz="0.002148"/>
+  </inertial>
+  <visual>
+    <origin xyz="-3.281761 -2.112438 -1.204635" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/forward_right_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-3.281761 -2.112438 -1.204635" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find four_diff_drive_description)/meshes/forward_right_wheel_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Rigid 1" type="fixed">
+  <origin xyz="0.95623 -6.3e-05 3.723376" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="DepthCam_1"/>
+</joint>
+
+<joint name="Rigid 2" type="fixed">
+  <origin xyz="3.030521 -6.3e-05 3.723376" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="Lidar_1"/>
+</joint>
+
+<joint name="fl_joint" type="continuous">
+  <origin xyz="3.281761 -2.112563 1.204635" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="forward_left_wheel_1"/>
+  <axis xyz="0.0 -1.0 -0.0"/>
+</joint>
+
+<joint name="bl_joint" type="continuous">
+  <origin xyz="-3.38075 -1.722563 1.204625" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="back_left_wheel_1"/>
+  <axis xyz="0.0 -1.0 -0.0"/>
+</joint>
+
+<joint name="br_joint" type="continuous">
+  <origin xyz="-3.38075 1.722438 1.204625" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="back_right_wheel_1"/>
+  <axis xyz="-0.0 1.0 0.0"/>
+</joint>
+
+<joint name="fr_joint" type="continuous">
+  <origin xyz="3.281761 2.112438 1.204635" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="forward_right_wheel_1"/>
+  <axis xyz="-0.0 1.0 0.0"/>
+</joint>
+
+</robot>

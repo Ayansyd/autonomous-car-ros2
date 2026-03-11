@@ -1,0 +1,78 @@
+<?xml version="1.0" ?>
+<robot name="four_diff_drive" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+<xacro:property name="body_color" value="Gazebo/Silver" />
+<xacro:property name="wheel_color" value="Gazebo/Black" />
+<xacro:property name="sensor_color" value="Gazebo/Black" />
+
+<gazebo reference="base_link">
+  <material>${body_color}</material>
+  <mu1>0.2</mu1>
+  <mu2>0.2</mu2>
+  <self_collide>true</self_collide>
+  <gravity>true</gravity>
+</gazebo>
+
+<gazebo reference="DepthCam_1">
+  <material>${sensor_color}</material>
+  <mu1>0.2</mu1>
+  <mu2>0.2</mu2>
+  <self_collide>true</self_collide>
+</gazebo>
+
+<gazebo reference="Lidar_1">
+  <material>${sensor_color}</material>
+  <mu1>0.2</mu1>
+  <mu2>0.2</mu2>
+  <self_collide>true</self_collide>
+</gazebo>
+
+<gazebo reference="forward_left_wheel_1">
+  <material>${wheel_color}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <self_collide>true</self_collide>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+</gazebo>
+
+<gazebo reference="back_left_wheel_1">
+  <material>${wheel_color}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <self_collide>true</self_collide>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+</gazebo>
+
+<gazebo reference="back_right_wheel_1">
+  <material>${wheel_color}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <self_collide>true</self_collide>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+</gazebo>
+
+<gazebo reference="forward_right_wheel_1">
+  <material>${wheel_color}</material>
+  <mu1>1</mu1>
+  <mu2>1</mu2>
+  <self_collide>true</self_collide>
+  <kp>100000000.0</kp>
+  <kd>100000000.0</kd>
+  <slip1>0</slip1>
+  <slip2>0</slip2>
+  <fdir1>0 0 0</fdir1>
+</gazebo>
+
+</robot>

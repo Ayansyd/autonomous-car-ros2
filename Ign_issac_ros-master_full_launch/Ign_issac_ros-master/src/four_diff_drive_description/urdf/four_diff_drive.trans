@@ -1,0 +1,48 @@
+<?xml version="1.0" ?>
+<robot name="four_diff_drive" xmlns:xacro="http://www.ros.org/wiki/xacro" >
+
+<transmission name="fl_joint_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="fl_joint">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="fl_joint_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="bl_joint_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="bl_joint">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="bl_joint_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="br_joint_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="br_joint">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="br_joint_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+<transmission name="bl_joint (1)_tran">
+  <type>transmission_interface/SimpleTransmission</type>
+  <joint name="bl_joint (1)">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+  </joint>
+  <actuator name="bl_joint (1)_actr">
+    <hardwareInterface>hardware_interface/EffortJointInterface</hardwareInterface>
+    <mechanicalReduction>1</mechanicalReduction>
+  </actuator>
+</transmission>
+
+</robot>
