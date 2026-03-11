@@ -1,0 +1,36 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+*.egg-info/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.env
+env/
+venv/
+
+# YOLOv5 weights and results
+yolov5/runs/
+yolov5/env/
+*.pt
+*.onnx
+
+# Logs and maps (generated at runtime)
+*.log
+cmdd.txt
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large binary/compiled files
+*.a
+*.so
+*.bin

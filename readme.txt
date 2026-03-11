@@ -1,0 +1,3 @@
+-> only run './run_robot.sh' command, it runs all the 3 files (real_bot launch file, ros_zenoh_bridge file, mobile_controller.py file simulataneously in 3 separate terminals).
+-> IGN_ros_,aster_full launch file is simulation od our custom bot
+->yolo5 for object detection --> refer the github to run object detection "https://github.com/ultralytics/yolov5"
